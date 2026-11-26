@@ -1,0 +1,7 @@
+interface:
+  display_name: "横屏导演分镜 · Stage 1"
+  short_description: "独立完成整场导演方案、横屏七列分镜及局部修订，按指定范围交付"
+  default_prompt: "使用 $horizontal-tv-stage1，根据我提供的文件完成本阶段指定范围。"
+
+policy:
+  allow_implicit_invocation: true
